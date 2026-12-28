@@ -29,3 +29,5 @@ https://media-ssl.musicradio.com/Heart10s
 https://playerservices.streamtheworld.com/api/livestream-redirect/987FMAAC.aac
 #EXTINF:-1 tvg-id="hanoi90" tvg-name="Hà Nội FM90" tvg-logo="https://i.postimg.cc/HLXtcjhK/hanoifm90.jpg" group-title="Địa phương",Hà Nội FM90
 https://events.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
+#EXTINF:-1 tvg-id="hanoi96" tvg-name="Hà Nội FM96" tvg-logo="https://i.postimg.cc/KYBdGGr4/hanoifm96.jpg" group-title="Địa phương",Hà Nội FM96
+https://events.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
