@@ -27,7 +27,7 @@ https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_rad
 https://media-ssl.musicradio.com/Heart10s
 #EXTINF:-1 tvg-id="987fm.sg" tvg-name="987 FM" tvg-logo="https://i.postimg.cc/pdsgbGCC/987.png" group-title="Âm nhạc" use-channel-logo="true",987 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/987FMAAC.aac
-#EXTINF:-1 tvg-id="hanoi90" tvg-name="Hà Nội FM90" tvg-logo="https://i.postimg.cc/HLXtcjhK/hanoifm90.jpg" group-title="Địa phương",Hà Nội FM90
+#EXTINF:-1 tvg-id="hanoi90" tvg-name="Hà Nội FM90" tvg-logo="https://i.postimg.cc/HLXtcjhK/hanoifm90.jpg" group-title="Địa phương" use-channel-logo="true",Hà Nội FM90
 https://events.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
-#EXTINF:-1 tvg-id="hanoi96" tvg-name="Hà Nội FM96" tvg-logo="https://i.postimg.cc/KYBdGGr4/hanoifm96.jpg" group-title="Địa phương",Hà Nội FM96
+#EXTINF:-1 tvg-id="hanoi96" tvg-name="Hà Nội FM96" tvg-logo="https://i.postimg.cc/KYBdGGr4/hanoifm96.jpg" group-title="Địa phương" use-channel-logo="true",Hà Nội FM96
 https://events.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
