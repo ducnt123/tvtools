@@ -56,6 +56,9 @@
     "vov4scl": {
       "defaultThumbnail": "https://media.vovmedia.vn/storage/radio/artwork/vov4-dong-bang-song-cuu-long.webp",
       "useDefaultThumbnail": true
+    },
+    "hanoi96": {
+      "useDefaultThumbnail": true
     }
   }
 }
