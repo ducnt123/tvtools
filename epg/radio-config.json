@@ -58,7 +58,7 @@
       "useDefaultThumbnail": true
     },
     "hanoi96": {
-      "useDefaultThumbnail": true
+      "useDefaultThumbnail": false
     }
   }
 }
