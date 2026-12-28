@@ -31,3 +31,5 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/987FMAAC.aac
 https://events.vtvdigital.vn/livestream/hanoiaudio_1-manifest.m3u8
 #EXTINF:-1 tvg-id="hanoi96" tvg-name="Hà Nội FM96" tvg-logo="https://i.postimg.cc/KYBdGGr4/hanoifm96.jpg" group-title="Địa phương" use-channel-logo="true",Hà Nội FM96
 https://events.vtvdigital.vn/livestream/hanoiaudio_2-manifest.m3u8
+#EXTINF:-1 tvg-id="quangninhradio1" tvg-name="Quảng Ninh Radio 1" tvg-logo="https://c--a6ce70fc-3299-4dbf-ba0d-0fdfadd5bc6a-prod.lovable.cloud/storage/v1/object/public/channel-logos/18b1cbd9-d306-4a2b-8c1d-5503a798ad11/63a730da-727b-46ce-9556-3b806407794f.png" group-title="Địa phương",Quảng Ninh Radio 1
+https://live.baoquangninh.vn/qtvlive/qnr1.m3u8
